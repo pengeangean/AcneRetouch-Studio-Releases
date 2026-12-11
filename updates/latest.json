@@ -1,0 +1,14 @@
+{
+  "product": "AcneRetouch Studio",
+  "version": "1.0.0",
+  "minimum_supported_version": "1.0.0",
+  "download_url": "",
+  "sha256": "",
+  "release_date": "2026-12-11",
+  "release_notes": [
+    "Initial official release",
+    "AI Acne Removal",
+    "Batch Photo Processing"
+  ],
+  "mandatory": false
+}
