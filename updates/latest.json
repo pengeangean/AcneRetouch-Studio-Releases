@@ -1,14 +1,26 @@
 {
   "product": "AcneRetouch Studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minimum_supported_version": "1.0.0",
-  "download_url": "",
-  "sha256": "",
-  "release_date": "2026-12-11",
-  "release_notes": [
-    "Initial official release",
-    "AI Acne Removal",
-    "Batch Photo Processing"
+  "channel": "stable",
+  "download_url": "https://github.com/pengeangean/AcneRetouch-Studio-Releases/releases/download/v1.1.0/AcneRetouch_Studio_Setup_v1.1.0_x64.exe",
+  "sha256": "4fdd22800325cee608f42e098fc5bd6f5683cf565d822afa6ed00500ad2bad0c",
+  "release_date": "2026-12-20",
+  "release_notes": "Body reshape (new section on the Body page of the icon bar)\n * AI reshape, Slim body, Heighten, Reduce head size, Slim neck, Neck length, Swan neck (left / right), Square shoulders (left / right), Enhance collarbones, Slim arms, Enhance bust, Slim waist, Slim belly, Enhance buttocks, Slim legs and Lengthen legs. Linked left / right sliders move together.\n * People and their body points are found on the computer with the MediaPipe pose models (OpenCV Zoo, Apache-2.0). Nothing is uploaded.\n * Smooth warps that keep long straight background lines straight; the preview and the exported photo get exactly the same reshape.\n * Heighten and Lengthen legs change everyone in the photo at once and need some space above the heads or below the feet.\n\nLayout\n * The icon bar of the Edit photos page moved to the right edge of the window, next to the panel it switches: Retouch, Body, Mask brush and Presets on top, then Show detections and Process all, and Settings at the bottom. Slightly larger icons. The Export button left the icon bar: export with EXPORT in the top bar or Ctrl+E, as before.\n * New Body button in the icon bar (under Retouch): it shows Body Retouching and Body reshape; Retouch shows the face, skin and eye sections. All settings, presets, undo and Sync adjustments work as before.\n * Edit page laid out like the reference screenshots: a bar above the photos with Mask brush (left) and Preset (right); the Original and Retouched labels sit on the photos next to the gap between them; larger filmstrip thumbnails; a wider right-hand panel.\n * Right-hand panel: grey section headers with white titles; the reset arrow of a section appears once something in it was changed; the value is shown right of its slider; notes in a dark box; Left / Right pairs show the link button right of both sliders. All switches, reset buttons and value boxes are still there.\n * The Fit button below the photo is wide enough for its Vietnamese and Khmer text.\n * 18 messages and notes that were still in English are now translated into Vietnamese and Khmer (for example the Presets panel hint).\n\nUpdates\n * Manual Only: the program no longer looks for updates by itself. There is no check at start-up, no background check and no automatic download. Click Check for Updates in Settings > General or About & Support.\n * Before anything is downloaded, the Update Center shows the release name, date, features and bug fixes, which are signed as part of the update information. Update Now approves the download and the installation; Not Now only closes the window and does not skip or postpone the version.\n * The setting \"Check for updates when the program starts\" and the Remind Me Later and Skip This Version buttons were removed.\n\nLicence and support\n * The licence agreement is complete: personal, non-commercial use on one computer per product key, the price (USD $25, one-time payment, no subscription or automatic billing), the refund policy, free replacement keys for a new computer, and the governing law (Kingdom of Cambodia).\n * Support is available 24 hours a day, 7 days a week. Publisher: Pengeang Ean, Phnom Penh, Cambodia.",
+  "release_name": "Body Reshape and New Layout",
+  "features": [
+    "Body reshape with 16 tools, including AI reshape, Slim body, Heighten, Slim waist and Lengthen legs, on the new Body page",
+    "People and body points are found on your computer with the MediaPipe pose models; nothing is uploaded",
+    "New layout: the icon bar is on the right edge, next to the panel it switches, with a new Body button",
+    "Redesigned right-hand panel, a bar above the photos for Mask brush and Preset, and larger filmstrip thumbnails",
+    "18 more messages and notes translated into Vietnamese and Khmer",
+    "Manual Only updates: the program looks for new versions only when you click Check for Updates, never at start-up or in the background",
+    "Completed licence agreement: personal use on one computer per product key, price USD $25 (one-time payment, no subscription), refund policy and governing law; support 24 hours a day, 7 days a week"
   ],
-  "mandatory": false
+  "bug_fixes": [
+    "The Fit button below the photo is now wide enough for its Vietnamese and Khmer text"
+  ],
+  "mandatory": false,
+  "published": true,
+  "signature": "7a9547cc83e0f8c00433a2317e76fa6016aad85e7b51cd113adf2d0e6e5ed40604b15aceff0b21ab6728eff4d0ee96a1201e0037905a158a20e7633e8dba710a"
 }
