@@ -1,5 +1,38 @@
 # Changelog
 
+## Version 1.2.0 - 2026-12-25
+
+### Face (new Face button in the icon bar, under Retouch)
+
+- Face-aware liquify: Eyes (size, height, width, tilt and distance, left and right), Nose (height, width), Mouth (smile, upper lip, lower lip, width, height) and Face shape (forehead, chin height, jawline, face width).
+- It uses the face model the program already has. With two or more faces in a photo, choose which faces change under Faces to change.
+
+### AI enhance and AI upscale
+
+- New AI enhance section at the top of the Retouch page: one AI enhance slider improves light, colour, contrast, detail and noise, guided by the faces so skin tones stay natural. Fine-tune it with Light, Colour, Detail and Noise reduction.
+- AI upscale (Off / 2x / 4x) in the AI enhance section: the exported copy is enlarged with the Real-ESRGAN model (BSD 3-Clause), on your computer. The preview keeps its normal size. The Export dialog can also set one size for all photos of an export.
+
+### Clothes (new Clothes button in the icon bar)
+
+- Remove wrinkles, Fold size and Keep fabric texture smooth the wrinkles of clothes; from about 60, Remove wrinkles also fills deep, sharp creases. Seams, stripes, checks, text and prints are kept.
+- The clothes are found automatically. The new Clothes mask of the Mask brush adds areas or keeps them as they are.
+
+### Sky (new Sky button in the icon bar)
+
+- Replace the sky with one of six skies (Clear blue, Soft clouds, Golden hour, Sunset, Dusk, Dramatic clouds) or with a sky photo of your own.
+- Replace sky, Sky brightness, Sky position, Edge softness and Match lighting. Hair, leaves and branches stay in front of the new sky. The new Sky mask of the Mask brush adds or keeps areas.
+
+### Skin tone (new section on the Retouch page, under Skin Retouching)
+
+- Auto evens the face, neck and body skin to the face's own healthy colour. Manual gives them the colour you choose: six skin colours, Choose colour... or the eyedropper (click the skin colour you want in the photo).
+- Skin tone slider from 0 to 100 %. Shading, pores and texture stay; eyes, brows, lips and hair do not change.
+
+### General
+
+- Everything is done on your computer; nothing is uploaded. Original photos are never changed.
+- All new texts are in English, Vietnamese and Khmer.
+- Settings and presets from earlier versions open exactly as before: every new tool starts switched off.
+
 ## Version 1.1.0 - 2026-12-20
 
 ### Body reshape (new section on the Body page of the icon bar)
